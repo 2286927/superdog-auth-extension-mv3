@@ -1,8 +1,13 @@
-# 解包产物
+# 构建产物（正式安装包在 GitHub Releases）
 *.crx
+*.zip
 dist/
 out/
 extracted/
+
+# 签名私钥：绝不入库
+*.pem
+keys/
 
 # Python
 __pycache__/
