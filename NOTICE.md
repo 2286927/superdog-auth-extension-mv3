@@ -32,6 +32,17 @@
 - 本项目自行编写或重写的部分（MV3 适配实现、工具脚本、文档）：采用 MIT，见 [LICENSE](LICENSE)。
 - 本仓库**不再分发**任何原厂二进制（`doghost.exe`、驱动、`.crx`）以及原厂图标美术资源。
 
+### MIT 许可覆盖的具体范围
+
+`LICENSE` 只覆盖本仓库中由本项目作者编写或重写的部分，包括但不限于：
+
+- `extension/manifest.json` 中的 Manifest V3 迁移改动与 `key` 字段
+- `extension/background.js`、`extension/content.js` 的 MV3 适配实现
+- `tools/` 下的脚本（`extract-crx.py`、`make-icon.py`、`build-crx.py`、`setup-native-host.ps1`）
+- 全部文档（`README.md`、`INSTALL.md`、`NOTICE.md`、`CHANGELOG.md`）
+
+上游原始扩展（SuperDog / SuperDog Authentication Extension）的著作权归其原始权利人所有，本项目不对其主张任何权利。
+
 ## 4. 权利通知与下架
 
 若您是上述作品的权利人，认为本仓库侵犯了您的权益，请通过 GitHub Issue 或仓库主页所列联系方式告知，说明具体内容与权利依据。本项目将在核实后**及时删除相关内容或整体下架仓库**，无需先行法律程序。
